@@ -18,6 +18,7 @@ Welcome! This wiki is the complete reference for every script in the collection 
 - [[Monitoring Scripts]] — Alerts and anomaly detection
 - [[Reporting Scripts]] — Search queries, heat maps, auction insights
 - [[Testing Scripts]] — A/B testing frameworks
+- [[Community Scripts]] — 31 scripts by other authors, with their licenses
 
 ### Reference
 - [[CONFIG Reference]] — Common configuration options across all scripts
