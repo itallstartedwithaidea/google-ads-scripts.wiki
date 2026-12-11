@@ -37,4 +37,4 @@ Note: This script runs in Google Apps Script, not Google Ads Scripts. It crawls 
 
 ## Community Scripts
 
-14 additional monitoring scripts covering broken URLs, budget depletion, capacity control, spend alerts, quality score drops, GMC disapprovals, and more. See [Monitoring README](../scripts/monitoring/).
+14 additional monitoring scripts covering broken URLs, budget depletion, capacity control, spend alerts, quality score drops, GMC disapprovals, and more. See [Monitoring README](https://github.com/itallstartedwithaidea/google-ads-scripts/tree/main/scripts/monitoring).

@@ -18,4 +18,4 @@ Same as above but segmented by device type (desktop, mobile, tablet).
 
 ## Full Script List
 
-See [Reporting README](../scripts/reporting/) for all 12 scripts.
+See [Reporting README](https://github.com/itallstartedwithaidea/google-ads-scripts/tree/main/scripts/reporting) for all 12 scripts.

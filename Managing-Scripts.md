@@ -41,4 +41,4 @@ Strips trademark symbols (™, ®, ℠, ©) from Responsive Search Ads and Perfo
 
 ## Community Scripts
 
-See the [Managing category README](../scripts/managing/) for the full list of 15 community scripts covering budget management, label copying, audience copying, duplicate detection, and more.
+See the [Managing category README](https://github.com/itallstartedwithaidea/google-ads-scripts/tree/main/scripts/managing) for the full list of 15 community scripts covering budget management, label copying, audience copying, duplicate detection, and more.
